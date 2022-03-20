@@ -1,0 +1,2 @@
+## AtlasC2
+Atlas is a C# based Command and Control Framework centered around stage 1 operations and modularity. The Atlas implant is HTTP based (currently unencrypted) and features capabilities including loading and managing C# assemblies into the implant process, shell command execution via cmd.exe and PowerShell, and common administration utils such as `ps`, `ipconfig`, `pwd`, and more.     
