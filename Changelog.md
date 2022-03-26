@@ -40,4 +40,4 @@ Atlas Changelog
 </details>
 
 ## Hotfixes
-v1.0.1 - Added sleep into while loop waiting for incoming tasks and set process to `Idle` on startup
+v1.0.1 (3/25/22) - Added sleep into while loop waiting for incoming tasks and set process to `Idle` on startup
